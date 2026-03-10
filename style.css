@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    background-color: #fff3d4; 
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 700px; 
+    width: 90%;
+    text-align: center;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: #ffca80;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 2.5rem; 
+    color: hsl(0, 0%, 20%);
+    margin-bottom: 25px;
+}
+
+.choices {
+    margin-bottom: 20px;
+}
+
+button {
+    font-size: 5rem; 
+    min-width: 120px;
+    border-radius: 200px;
+    background-color: hsl(210, 100%, 88%); 
+    border: 4px solid black;             
+    cursor: pointer;
+    transition: background-color 0.5s ease, transform 0.1s ease;
+    margin: 0 15px; 
+    margin-bottom: 30px; 
+}
+
+button:hover {
+    background-color: hsl(200, 100%, 70%);
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+#playerDisplay, #computerDisplay {
+    font-size: 2rem; 
+    margin-bottom: 5px;
+}
+
+#resultDisplay {
+    font-size: 3rem; 
+    margin: 20px 0;
+}
+
+.scoreDisplay {
+    font-size: 1.5rem; 
+    margin-bottom: 5px;
+}
+
+.greenText, #playerScoreDisplay {
+    color: hsl(130, 81%, 40%);
+}
+
+.redText, #computerScoreDisplay {
+    color: hsl(0, 84%, 60%);
+}
+
+/* Reset button styling */
+.resetButton {
+    font-size: 1.2rem;
+    min-width: auto;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
